@@ -1,4 +1,6 @@
-**Créer un dossier et l'ouvrir avec Visual studio code :**
+**Créer un dossier et l'ouvrir avec Visual studio code**
+
+**Dans le terminal taper les commandes suivantes :**
 
 git init
 
@@ -8,4 +10,8 @@ cd easyRDV
 
 composer update
 
-php artisan key:generate +.env
+**Copier/Coller le fichier** .env.example **et le renommer en** .env
+
+**Dans le terminal taper la commande suivante :**
+
+php artisan key:generate
