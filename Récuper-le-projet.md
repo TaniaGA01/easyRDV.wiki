@@ -8,7 +8,7 @@ git clone https://github.com/TaniaGA01/easyRDV.git
 
 cd easyRDV
 
-composer install (composer update)
+composer install (pas : composer update)
 
 **Copier/Coller le fichier** .env.example **et le renommer en** .env
 
