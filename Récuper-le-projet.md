@@ -10,6 +10,8 @@ cd easyRDV
 
 composer install (pas : composer update)
 
+npm i
+
 **Copier/Coller le fichier** .env.example **et le renommer en** .env
 
 **Dans le terminal taper la commande suivante :**
